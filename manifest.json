@@ -1,0 +1,39 @@
+{
+  "id": "community.bodianmusic",
+  "providerId": "bodianmusic",
+  "name": "波点音乐",
+  "author": "bodianmusic contributors",
+  "version": "0.2.1",
+  "apiVersion": 2,
+  "entry": "index.js",
+  "description": "搜索和浏览波点音乐，扫码登录后使用账号的自建与收藏歌单、喜欢的歌曲，并按账号本身的权益播放。非官方插件。",
+  "capabilities": [
+    "catalog.search", "catalog.track", "catalog.tracks",
+    "playback.resolve", "playback.qualities", "lyrics.get",
+    "feed.home", "feed.discover",
+    "album.get", "album.tracks", "artist.get", "artist.tracks", "artist.albums", "playlist.get", "playlist.tracks",
+    "account.get",
+    "library.likedTracks", "library.createdPlaylists", "library.savedPlaylists", "library.savedAlbums", "library.followedArtists",
+    "track.liked", "track.like", "collection.saved", "collection.save",
+    "playlist.create", "playlist.update", "playlist.delete", "playlist.addTracks", "playlist.removeTracks",
+    "feature.invoke"
+  ],
+  "catalogBatchSize": 4,
+  "searchTypes": ["track", "artist", "album", "playlist"],
+  "collectionTypes": ["album", "artist", "playlist"],
+  "permissions": {
+    "network": ["*.kuwo.cn"],
+    "storage": true
+  },
+  "features": {
+    "login": ["startQrLogin", "pollQrLogin", "cancelQrLogin", "sessionState", "logout"]
+  },
+  "sessionKeys": ["session"],
+  "concurrentReadOperations": [
+    "catalog.search", "catalog.track", "catalog.tracks", "playback.resolve", "playback.qualities", "lyrics.get",
+    "feed.home", "feed.discover",
+    "album.get", "album.tracks", "artist.get", "artist.tracks", "artist.albums", "playlist.get", "playlist.tracks",
+    "library.likedTracks", "library.createdPlaylists", "library.savedPlaylists", "library.savedAlbums", "library.followedArtists",
+    "track.liked", "collection.saved"
+  ]
+}

@@ -1,0 +1,12 @@
+Bodian Music source for MeiloX (community.bodianmusic)
+
+An unofficial plugin. It is not affiliated with or endorsed by Bodian Music,
+Kuwo, or the MeiloX project.
+
+Endpoint names and the request format were learned by reading these MIT
+licensed open source clients. No code was copied from them.
+
+  PyBodian            Copyright (c) 2026 MoeclubM
+                      https://github.com/MoeclubM/pybodian
+  ypm-plugin-bodian   Copyright (c) 2026 cyqmq
+                      https://github.com/cyqmq/ypm-plugin-bodian
